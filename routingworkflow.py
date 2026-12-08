@@ -1,10 +1,12 @@
 from dotenv import load_dotenv
+
 load_dotenv()
 
-from typing import TypedDict, Literal
-from pydantic import BaseModel
+from typing import Literal, TypedDict
+
 from langchain.chat_models import init_chat_model
-from langgraph.graph import StateGraph, START, END
+from langgraph.graph import END, START, StateGraph
+from pydantic import BaseModel
 
 model = init_chat_model("groq:openai/gpt-oss-20b")
 
